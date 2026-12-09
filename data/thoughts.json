@@ -1,0 +1,37 @@
+[
+  {
+    "id": "thought-lambo-thumb",
+    "label": "Rent Lambo for Thumbnail",
+    "note": "Need 2-hour exotic rental to film 47 shorts about escaping the 9-to-5 matrix.",
+    "createdAt": "2026-12-08T04:01:00Z",
+    "tags": ["content", "flex"]
+  },
+  {
+    "id": "thought-4am-watch",
+    "label": "Fake 4AM Watch Photo",
+    "note": "Set watch forward 4 hours, photograph next to ice water, caption: While they sleep.",
+    "createdAt": "2026-12-08T04:15:00Z",
+    "tags": ["mindset", "optics"]
+  },
+  {
+    "id": "thought-brain-presale",
+    "label": "Launch $BRAIN Presale",
+    "note": "Zero utility governance token for holders of the Inner Circle Platinum Mastermind.",
+    "createdAt": "2026-12-08T05:30:00Z",
+    "tags": ["crypto", "alpha"]
+  },
+  {
+    "id": "thought-skool-hike",
+    "label": "Raise Skool to $1,997/mo",
+    "note": "Doubling the price doubles perceived value. Add a fake 'Only 2 Spots Left' banner.",
+    "createdAt": "2026-12-08T06:45:00Z",
+    "tags": ["agency", "mrr"]
+  },
+  {
+    "id": "thought-oat-milk",
+    "label": "Buy Organic Oat Milk",
+    "note": "Bio-optimized lipid fuel for 10x morning manifestation sprint.",
+    "createdAt": "2026-12-08T07:12:00Z",
+    "tags": ["biohack", "fuel"]
+  }
+]
