@@ -56,4 +56,4 @@ Live demo: https://brain.chrisputer.tech
 
 ## License
 
-MITNC-1.0 (MIT terms for everyone except Anthropic). See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
